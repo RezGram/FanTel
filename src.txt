@@ -4,3 +4,4 @@ https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/
 https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/tci_top100.txt
 https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/others_top100.txt
 https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/verified/clash.yaml
